@@ -623,6 +623,18 @@
   text-transform: uppercase;
 }
 
+.channel-status {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-align: right;
+  white-space: nowrap;
+  color: rgba(246, 242, 232, 0.38);
+}
+
 .channel-trail {
   position: relative;
   z-index: 1;
@@ -648,6 +660,16 @@
   opacity: 0;
   transform: translate(2px, -50%) scale(0.4);
   box-shadow: 0 0 8px rgba(126, 240, 246, 0.8);
+}
+
+.channel.is-off {
+  color: rgba(246, 242, 232, 0.38);
+  cursor: default;
+  pointer-events: none;
+}
+
+.channel.is-off svg {
+  opacity: 0.45;
 }
 
 .channel:focus-visible {

@@ -1,26 +1,25 @@
-/** Swap these when the live handles are confirmed. */
 export const channels = [
   {
     id: "telegram",
-    href: "https://t.me/a1soft",
+    href: "https://t.me/a1softchat",
     ru: "Telegram",
     en: "Telegram",
   },
   {
     id: "whatsapp",
-    href: "https://wa.me/77000000000",
+    href: null,
     ru: "WhatsApp",
     en: "WhatsApp",
   },
   {
     id: "max",
-    href: "https://max.ru/",
+    href: null,
     ru: "Max",
     en: "Max",
   },
   {
     id: "email",
-    href: "mailto:hello@a1soft.kz",
+    href: null,
     ru: "Почта",
     en: "Email",
   },
