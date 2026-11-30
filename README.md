@@ -21,7 +21,9 @@ Open the printed local URL. Add `?visual=static` to freeze the hero.
 
 ## Deploy
 
-Production is **Vercel**, same as the other Next.js sites. Push `main` to GitHub; Vercel builds from `vercel.json`.
+**Vercel:** push `main` to GitHub; Vercel builds from `vercel.json`.
+
+**Beget (FTP):** `npm run build` writes a static site to `out/`. Upload the contents of `out/` into `public_html` (keep `_next`, `visuals`, `brand`, `index.html`, and `.htaccess`).
 
 ## Stack
 

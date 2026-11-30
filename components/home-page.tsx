@@ -6,21 +6,20 @@ import { Backdrop } from "@/components/backdrop";
 import { Channels } from "@/components/channels";
 import { copy, type Lang } from "@/lib/i18n";
 
-type HomePageProps = {
-  visualStatic: boolean;
-};
-
-export function HomePage({ visualStatic }: HomePageProps) {
+export function HomePage() {
   const [lang, setLang] = useState<Lang>("en");
   const [reduceMotion, setReduceMotion] = useState(false);
   const [motionReady, setMotionReady] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [visualStatic, setVisualStatic] = useState(false);
   const t = copy[lang];
   const live = motionReady && !visualStatic && !reduceMotion;
 
   useEffect(() => {
     const saved = window.localStorage.getItem("a1soft-lang");
     if (saved === "en" || saved === "ru") setLang(saved);
+    const visual = new URLSearchParams(window.location.search).get("visual");
+    setVisualStatic(visual === "static");
   }, []);
 
   useEffect(() => {
