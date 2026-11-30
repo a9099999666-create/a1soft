@@ -663,6 +663,7 @@
 }
 
 .channel.is-off {
+  overflow: visible;
   color: rgba(246, 242, 232, 0.38);
   cursor: default;
   pointer-events: none;
