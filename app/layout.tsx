@@ -10,10 +10,30 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "A1Soft",
+  metadataBase: new URL("https://a1soft.ru"),
+  title: {
+    default: "A1Soft — сложное должно быть простым",
+    template: "%s · A1Soft",
+  },
   description:
-    "The complex should be simple. An international team. Our own products in software development and artificial intelligence.",
+    "A1Soft — международная команда. Сложное должно быть простым. Собственные продукты в программной разработке и искусственном интеллекте.",
   applicationName: "A1Soft",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    type: "website",
+    locale: "ru_RU",
+    url: "https://a1soft.ru",
+    siteName: "A1Soft",
+    title: "A1Soft — сложное должно быть простым",
+    description:
+      "Международная команда. Собственные продукты в программной разработке и искусственном интеллекте.",
+  },
 };
 
 export const viewport: Viewport = {
